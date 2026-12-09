@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the SeaweedFS TOS 7 Docker application.
+# File name MUST be: seaweedfs.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# fe2131-art is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "SeaweedFS"
+auth = "fe2131-art"
+descript = "SeaweedFS 是 TerraMaster NAS 上的开源分布式文件与对象存储系统，在单个容器中提供兼容 S3 的端点。基于官方 SeaweedFS 容器镜像打包（Apache-2.0）；所有数据都存放在 TOS 数据文件夹中，请随 NAS 的其他数据一起备份。仅发布 S3 端口。没有身份验证且连接为明文 HTTP，任何能访问该端口的人都可以读取、写入和删除存储的对象。请仅在可信局域网中使用，切勿暴露到互联网。首次下载约 297 MB。"
+
+[zh-hk]
+name = "SeaweedFS"
+auth = "fe2131-art"
+descript = "SeaweedFS 是 TerraMaster NAS 上的開源分散式檔案與物件儲存系統，在單個容器中提供相容 S3 的端點。基於官方 SeaweedFS 容器映像打包（Apache-2.0）；所有資料都存放在 TOS 資料資料夾中，請隨 NAS 的其他資料一起備份。僅發布 S3 連接埠。沒有身分驗證且連線為明文 HTTP，任何能存取該連接埠的人都可以讀取、寫入和刪除儲存的物件。請僅在可信區域網路中使用，切勿暴露到網際網路。首次下載約 297 MB。"
+
+[en-us]
+name = "SeaweedFS"
+auth = "fe2131-art"
+descript = "SeaweedFS is an open-source distributed file and object storage system on your TerraMaster NAS, providing an S3-compatible endpoint in a single container. Packaged from the official SeaweedFS container image (Apache-2.0); all data lives in the TOS data folder, so back it up with the rest of your NAS data. Only the S3 port is published. There is no authentication and the connection is plain HTTP, so anyone who can reach the port can read, write and delete stored objects. Trusted LAN only, never expose it to the internet. The first download is about 297 MB."
+
+[ko-kr]
+name = "SeaweedFS"
+auth = "fe2131-art"
+descript = "SeaweedFS는 TerraMaster NAS에서 단일 컨테이너로 S3 호환 엔드포인트를 제공하는 오픈소스 분산 파일 및 객체 스토리지 시스템입니다. 공식 SeaweedFS 컨테이너 이미지(Apache-2.0)로 패키징되었으며, 모든 데이터는 TOS 데이터 폴더에 저장되므로 NAS의 다른 데이터와 함께 백업하십시오. S3 포트만 공개됩니다. 인증이 없고 연결은 평문 HTTP이므로 포트에 접근할 수 있는 누구나 저장된 객체를 읽고 쓰고 삭제할 수 있습니다. 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마십시오. 첫 다운로드는 약 297 MB입니다."
+
+[ja-jp]
+name = "SeaweedFS"
+auth = "fe2131-art"
+descript = "SeaweedFS は TerraMaster NAS 上で動作するオープンソースの分散ファイル・オブジェクトストレージで、単一コンテナで S3 互換エンドポイントを提供します。公式 SeaweedFS コンテナイメージ（Apache-2.0）でパッケージングされ、すべてのデータは TOS データフォルダに保存されるため、NAS の他のデータと一緒にバックアップしてください。公開されるのは S3 ポートのみです。認証はなく接続は平文 HTTP のため、ポートに到達できる人は誰でも保存オブジェクトの読み取り・書き込み・削除ができます。信頼できる LAN 内でのみ使用し、インターネットに公開しないでください。初回ダウンロードは約 297 MB です。"
+
+[de-de]
+name = "SeaweedFS"
+auth = "fe2131-art"
+descript = "SeaweedFS ist ein Open-Source-System für verteilte Datei- und Objektspeicherung auf Ihrem TerraMaster NAS und bietet einen S3-kompatiblen Endpunkt in einem einzelnen Container. Gepackt aus dem offiziellen SeaweedFS-Container-Image (Apache-2.0); alle Daten liegen im TOS-Datenordner, sichern Sie ihn daher mit den übrigen NAS-Daten. Nur der S3-Port wird veröffentlicht. Es gibt keine Authentifizierung und die Verbindung ist unverschlüsseltes HTTP, sodass jeder mit Zugriff auf den Port gespeicherte Objekte lesen, schreiben und löschen kann. Nur in einem vertrauenswürdigen LAN, niemals ins Internet freigeben. Der erste Download beträgt etwa 297 MB."
+
+[fr-fr]
+name = "SeaweedFS"
+auth = "fe2131-art"
+descript = "SeaweedFS est un système open source de stockage distribué de fichiers et d'objets sur votre NAS TerraMaster, fournissant un point de terminaison compatible S3 dans un seul conteneur. Package créé à partir de l'image de conteneur officielle SeaweedFS (Apache-2.0) ; toutes les données vivent dans le dossier de données TOS, sauvegardez-le donc avec le reste de vos données NAS. Seul le port S3 est publié. Il n'y a aucune authentification et la connexion est en HTTP non chiffré, donc toute personne pouvant atteindre le port peut lire, écrire et supprimer les objets stockés. Réseau local de confiance uniquement, ne l'exposez jamais à Internet. Le premier téléchargement fait environ 297 Mo."
+
+[it-it]
+name = "SeaweedFS"
+auth = "fe2131-art"
+descript = "SeaweedFS è un sistema open source di archiviazione distribuita di file e oggetti sul tuo NAS TerraMaster, che fornisce un endpoint compatibile S3 in un singolo container. Pacchetto basato sull'immagine container ufficiale SeaweedFS (Apache-2.0); tutti i dati vivono nella cartella dati TOS, quindi eseguine il backup con il resto dei dati del NAS. Viene pubblicata solo la porta S3. Non c'è autenticazione e la connessione è HTTP in chiaro, quindi chiunque possa raggiungere la porta può leggere, scrivere ed eliminare gli oggetti archiviati. Solo su LAN fidata, non esporlo mai a Internet. Il primo download è di circa 297 MB."
+
+[es-es]
+name = "SeaweedFS"
+auth = "fe2131-art"
+descript = "SeaweedFS es un sistema de código abierto de almacenamiento distribuido de archivos y objetos en tu NAS TerraMaster, que ofrece un punto de conexión compatible con S3 en un solo contenedor. Empaquetado desde la imagen de contenedor oficial de SeaweedFS (Apache-2.0); todos los datos viven en la carpeta de datos de TOS, así que haz copia de seguridad junto con el resto de tus datos del NAS. Solo se publica el puerto S3. No hay autenticación y la conexión es HTTP sin cifrar, así que cualquiera que pueda llegar al puerto puede leer, escribir y eliminar los objetos almacenados. Solo en una LAN de confianza, nunca lo expongas a Internet. La primera descarga es de unos 297 MB."
+
+[hu-hu]
+name = "SeaweedFS"
+auth = "fe2131-art"
+descript = "A SeaweedFS nyílt forráskódú elosztott fájl- és objektumtároló rendszer a TerraMaster NAS-on, amely egyetlen konténerben S3-kompatibilis végpontot biztosít. A hivatalos SeaweedFS konténerkép (Apache-2.0) alapján csomagolva; minden adat a TOS adatmappájában található, ezért készítsen róla biztonsági másolatot a NAS többi adatával együtt. Csak az S3 port kerül közzétételre. Nincs hitelesítés és a kapcsolat titkosítatlan HTTP, így aki eléri a portot, olvashatja, írhatja és törölheti a tárolt objektumokat. Csak megbízható LAN-on, soha ne tegye ki az internetnek. Az első letöltés körülbelül 297 MB."
+
+[pl-pl]
+name = "SeaweedFS"
+auth = "fe2131-art"
+descript = "SeaweedFS to otwartoźródłowy rozproszony system przechowywania plików i obiektów na Twoim NAS TerraMaster, zapewniający zgodny z S3 punkt końcowy w jednym kontenerze. Pakiet oparty na oficjalnym obrazie kontenera SeaweedFS (Apache-2.0); wszystkie dane znajdują się w folderze danych TOS, więc twórz jego kopię zapasową wraz z resztą danych NAS. Publikowany jest tylko port S3. Nie ma uwierzytelniania, a połączenie to nieszyfrowany HTTP, więc każdy, kto może dotrzeć do portu, może odczytywać, zapisywać i usuwać przechowywane obiekty. Tylko w zaufanej sieci LAN, nigdy nie wystawiaj go do internetu. Pierwsze pobranie to około 297 MB."
+
+[tr-tr]
+name = "SeaweedFS"
+auth = "fe2131-art"
+descript = "SeaweedFS, TerraMaster NAS'ınızda tek bir kapsayıcıda S3 uyumlu bir uç nokta sağlayan açık kaynaklı dağıtık dosya ve nesne depolama sistemidir. Resmi SeaweedFS kapsayıcı görüntüsünden (Apache-2.0) paketlenmiştir; tüm veriler TOS veri klasöründe bulunur, bu yüzden NAS verilerinizin geri kalanıyla birlikte yedekleyin. Yalnızca S3 bağlantı noktası yayınlanır. Kimlik doğrulama yoktur ve bağlantı düz HTTP'dir, bu nedenle bağlantı noktasına ulaşabilen herkes depolanan nesneleri okuyabilir, yazabilir ve silebilir. Yalnızca güvenilir LAN'da kullanın, asla internete açmayın. İlk indirme yaklaşık 297 MB'dir."
+
+[ru-ru]
+name = "SeaweedFS"
+auth = "fe2131-art"
+descript = "SeaweedFS — это открытая распределённая система хранения файлов и объектов на вашем NAS TerraMaster, предоставляющая S3-совместимую конечную точку в одном контейнере. Пакет собран из официального образа контейнера SeaweedFS (Apache-2.0); все данные находятся в папке данных TOS, поэтому создавайте её резервную копию вместе с остальными данными NAS. Публикуется только порт S3. Аутентификации нет, а соединение — обычный HTTP, поэтому любой, кто может достичь порта, может читать, записывать и удалять сохранённые объекты. Только в доверенной локальной сети, никогда не открывайте доступ из интернета. Первая загрузка составляет около 297 МБ."
+
+[pt-pt]
+name = "SeaweedFS"
+auth = "fe2131-art"
+descript = "O SeaweedFS é um sistema de código aberto de armazenamento distribuído de ficheiros e objetos no seu NAS TerraMaster, fornecendo um ponto de extremidade compatível com S3 num único contentor. Empacotado a partir da imagem de contentor oficial do SeaweedFS (Apache-2.0); todos os dados vivem na pasta de dados do TOS, por isso faça cópia de segurança juntamente com o resto dos dados do NAS. Apenas a porta S3 é publicada. Não há autenticação e a ligação é HTTP simples, pelo que qualquer pessoa que consiga alcançar a porta pode ler, escrever e eliminar os objetos armazenados. Apenas numa LAN de confiança, nunca o exponha à Internet. A primeira transferência é de cerca de 297 MB."
+
+[cs-cz]
+name = "SeaweedFS"
+auth = "fe2131-art"
+descript = "SeaweedFS je open-source distribuovaný systém pro ukládání souborů a objektů na vašem NAS TerraMaster, který v jediném kontejneru poskytuje koncový bod kompatibilní s S3. Balíček vychází z oficiálního obrazu kontejneru SeaweedFS (Apache-2.0); všechna data jsou ve složce dat TOS, zálohujte ji proto spolu se zbytkem dat NAS. Publikuje se pouze port S3. Neexistuje žádné ověřování a připojení je prosté HTTP, takže kdokoli, kdo se dostane k portu, může číst, zapisovat a mazat uložené objekty. Pouze v důvěryhodné síti LAN, nikdy jej nevystavujte internetu. První stažení má asi 297 MB."
+
+[da-dk]
+name = "SeaweedFS"
+auth = "fe2131-art"
+descript = "SeaweedFS er et open source-system til distribueret fil- og objektlagring på din TerraMaster NAS, der leverer et S3-kompatibelt slutpunkt i en enkelt container. Pakket fra det officielle SeaweedFS-containerimage (Apache-2.0); alle data ligger i TOS-data-mappen, så sikkerhedskopiér den sammen med resten af dine NAS-data. Kun S3-porten offentliggøres. Der er ingen godkendelse, og forbindelsen er almindelig HTTP, så alle, der kan nå porten, kan læse, skrive og slette lagrede objekter. Kun på et betroet LAN, eksponér det aldrig mod internettet. Den første download er cirka 297 MB."
+
+[nl-nl]
+name = "SeaweedFS"
+auth = "fe2131-art"
+descript = "SeaweedFS is een open-source gedistribueerd systeem voor bestands- en objectopslag op uw TerraMaster NAS, dat een S3-compatibel eindpunt in één container biedt. Verpakt vanuit de officiële SeaweedFS-containerimage (Apache-2.0); alle gegevens staan in de TOS-gegevensmap, maak er dus een back-up van samen met de rest van uw NAS-gegevens. Alleen de S3-poort wordt gepubliceerd. Er is geen authenticatie en de verbinding is gewoon HTTP, dus iedereen die de poort kan bereiken, kan opgeslagen objecten lezen, schrijven en verwijderen. Alleen op een vertrouwd LAN, stel het nooit bloot aan internet. De eerste download is ongeveer 297 MB."
+
+[nb-no]
+name = "SeaweedFS"
+auth = "fe2131-art"
+descript = "SeaweedFS er et åpen kildekode-system for distribuert fil- og objektlagring på TerraMaster NAS-en din, som gir et S3-kompatibelt endepunkt i én enkelt container. Pakket fra det offisielle SeaweedFS-containerbildet (Apache-2.0); alle data ligger i TOS-datamappen, så ta sikkerhetskopi av den sammen med resten av NAS-dataene dine. Bare S3-porten publiseres. Det er ingen autentisering og tilkoblingen er vanlig HTTP, så alle som kan nå porten kan lese, skrive og slette lagrede objekter. Bare på et betrodd LAN, aldri eksponer det mot internett. Den første nedlastingen er omtrent 297 MB."
+
+[sv-se]
+name = "SeaweedFS"
+auth = "fe2131-art"
+descript = "SeaweedFS är ett system med öppen källkod för distribuerad fil- och objektlagring på din TerraMaster NAS, som tillhandahåller en S3-kompatibel slutpunkt i en enda container. Paketerat från den officiella SeaweedFS-containerbilden (Apache-2.0); all data finns i TOS-datamappen, så säkerhetskopiera den tillsammans med resten av din NAS-data. Endast S3-porten publiceras. Det finns ingen autentisering och anslutningen är vanlig HTTP, så alla som kan nå porten kan läsa, skriva och radera lagrade objekt. Endast på ett betrott LAN, exponera det aldrig mot internet. Den första nedladdningen är cirka 297 MB."
+
+[el-gr]
+name = "SeaweedFS"
+auth = "fe2131-art"
+descript = "Το SeaweedFS είναι ένα σύστημα ανοιχτού κώδικα για κατανεμημένη αποθήκευση αρχείων και αντικειμένων στο TerraMaster NAS σας, που παρέχει ένα τελικό σημείο συμβατό με S3 σε ένα μόνο κοντέινερ. Συσκευασμένο από την επίσημη εικόνα κοντέινερ SeaweedFS (Apache-2.0)· όλα τα δεδομένα βρίσκονται στον φάκελο δεδομένων TOS, οπότε δημιουργήστε αντίγραφο ασφαλείας μαζί με τα υπόλοιπα δεδομένα του NAS. Δημοσιεύεται μόνο η θύρα S3. Δεν υπάρχει έλεγχος ταυτότητας και η σύνδεση είναι απλό HTTP, οπότε όποιος μπορεί να φτάσει στη θύρα μπορεί να διαβάσει, να γράψει και να διαγράψει τα αποθηκευμένα αντικείμενα. Μόνο σε αξιόπιστο LAN, ποτέ μην το εκθέτετε στο διαδίκτυο. Η πρώτη λήψη είναι περίπου 297 MB."
+
+[ro-ro]
+name = "SeaweedFS"
+auth = "fe2131-art"
+descript = "SeaweedFS este un sistem open-source de stocare distribuită de fișiere și obiecte pe NAS-ul dvs. TerraMaster, oferind un punct final compatibil S3 într-un singur container. Pachetat din imaginea oficială de container SeaweedFS (Apache-2.0); toate datele se află în folderul de date TOS, așa că faceți o copie de rezervă împreună cu restul datelor NAS. Este publicat doar portul S3. Nu există autentificare, iar conexiunea este HTTP simplu, astfel încât oricine poate ajunge la port poate citi, scrie și șterge obiectele stocate. Doar într-o rețea LAN de încredere, nu îl expuneți niciodată la internet. Prima descărcare este de aproximativ 297 MB."
+
+[th-th]
+name = "SeaweedFS"
+auth = "fe2131-art"
+descript = "SeaweedFS เป็นระบบจัดเก็บไฟล์และอ็อบเจ็กต์แบบกระจายโอเพนซอร์สบน TerraMaster NAS ของคุณ ให้บริการปลายทางที่เข้ากันได้กับ S3 ในคอนเทนเนอร์เดียว แพ็กเกจจากอิมเมจคอนเทนเนอร์ SeaweedFS อย่างเป็นทางการ (Apache-2.0) ข้อมูลทั้งหมดอยู่ในโฟลเดอร์ข้อมูล TOS โปรดสำรองข้อมูลพร้อมกับข้อมูล NAS ส่วนที่เหลือ เผยแพร่เฉพาะพอร์ต S3 เท่านั้น ไม่มีการยืนยันตัวตนและการเชื่อมต่อเป็น HTTP ธรรมดา ดังนั้นใครก็ตามที่เข้าถึงพอร์ตได้สามารถอ่าน เขียน และลบอ็อบเจ็กต์ที่จัดเก็บไว้ได้ ใช้เฉพาะใน LAN ที่เชื่อถือได้เท่านั้น อย่าเปิดเผยสู่อินเทอร์เน็ต การดาวน์โหลดครั้งแรกประมาณ 297 MB"
+
+[vi-vn]
+name = "SeaweedFS"
+auth = "fe2131-art"
+descript = "SeaweedFS là hệ thống lưu trữ tệp và đối tượng phân tán mã nguồn mở trên NAS TerraMaster của bạn, cung cấp điểm cuối tương thích S3 trong một vùng chứa duy nhất. Được đóng gói từ hình ảnh vùng chứa SeaweedFS chính thức (Apache-2.0); mọi dữ liệu nằm trong thư mục dữ liệu TOS, vì vậy hãy sao lưu cùng với phần còn lại của dữ liệu NAS. Chỉ cổng S3 được công bố. Không có xác thực và kết nối là HTTP thuần, vì vậy bất kỳ ai có thể truy cập cổng đều có thể đọc, ghi và xóa các đối tượng đã lưu. Chỉ dùng trong LAN đáng tin cậy, không bao giờ đưa ra internet. Lần tải đầu tiên khoảng 297 MB."
+
+[id-id]
+name = "SeaweedFS"
+auth = "fe2131-art"
+descript = "SeaweedFS adalah sistem penyimpanan file dan objek terdistribusi sumber terbuka di NAS TerraMaster Anda, menyediakan titik akhir yang kompatibel dengan S3 dalam satu kontainer. Dikemas dari image kontainer resmi SeaweedFS (Apache-2.0); semua data berada di folder data TOS, jadi cadangkan bersama data NAS lainnya. Hanya port S3 yang diterbitkan. Tidak ada autentikasi dan koneksinya HTTP biasa, sehingga siapa pun yang dapat mencapai port dapat membaca, menulis, dan menghapus objek yang tersimpan. Hanya di LAN tepercaya, jangan pernah mengeksposnya ke internet. Unduhan pertama sekitar 297 MB."
+
+[ar-sa]
+name = "SeaweedFS"
+auth = "fe2131-art"
+descript = "SeaweedFS هو نظام تخزين ملفات وكائنات موزع مفتوح المصدر على جهاز TerraMaster NAS الخاص بك، يوفر نقطة نهاية متوافقة مع S3 في حاوية واحدة. تم تجميعه من صورة حاوية SeaweedFS الرسمية (Apache-2.0)؛ جميع البيانات موجودة في مجلد بيانات TOS، لذا قم بنسخها احتياطيًا مع بقية بيانات NAS. يتم نشر منفذ S3 فقط. لا توجد مصادقة والاتصال HTTP عادي، لذا يمكن لأي شخص يصل إلى المنفذ قراءة الكائنات المخزنة وكتابتها وحذفها. في شبكة محلية موثوقة فقط، ولا تعرضه للإنترنت أبدًا. التنزيل الأول حوالي 297 ميغابايت."
+
+[he-il]
+name = "SeaweedFS"
+auth = "fe2131-art"
+descript = "SeaweedFS היא מערכת אחסון קבצים ואובייקטים מבוזרת בקוד פתוח ב-NAS של TerraMaster שלכם, המספקת נקודת קצה תואמת S3 במכולה אחת. ארוזה מתמונת המכולה הרשמית של SeaweedFS (Apache-2.0); כל הנתונים נמצאים בתיקיית הנתונים של TOS, לכן גבו אותה יחד עם שאר נתוני ה-NAS. רק יציאת ה-S3 מתפרסמת. אין אימות והחיבור הוא HTTP רגיל, כך שכל מי שיכול להגיע ליציאה יכול לקרוא, לכתוב ולמחוק אובייקטים מאוחסנים. רק ברשת LAN מהימנה, לעולם אל תחשפו אותה לאינטרנט. ההורדה הראשונה היא כ-297 MB."

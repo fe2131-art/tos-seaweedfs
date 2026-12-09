@@ -1,0 +1,62 @@
+version: "3.8"
+
+services:
+  seaweedfs-fe2131art:
+    # Official SeaweedFS image (chrislusf/seaweedfs on
+    # Docker Hub, upstream's own image), version-pinned
+    # to the 4.57 release tag, not latest.
+    image: chrislusf/seaweedfs:4.57
+    container_name: seaweedfs-fe2131art
+    restart: unless-stopped
+    volumes:
+      # The image's declared /data volume: the TOS data
+      # folder holds all stored objects and metadata.
+      # An empty folder is safe: the single-node "mini"
+      # mode initializes its storage there on first
+      # start. Back this folder up with the rest of the
+      # NAS data and keep it private.
+      - /Volume1/DockerAppData/seaweedfs-fe2131art/data:/data
+    # S3-compatible endpoint only (8333 inside the
+    # container). The master, volume, filer, WebDAV
+    # and Admin UI ports stay inside the container and
+    # are not published.
+    ports:
+      - "18152:8333"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # The image's own single-node mode ("mini", its
+    # default Cmd): one process runs the master, a
+    # volume server, the filer and the S3 gateway, so
+    # no external database or second container is
+    # needed. The two allowInsecureBind flags are the
+    # upstream-documented way to keep the
+    # unauthenticated Admin UI and WebDAV on loopback
+    # inside the container instead of binding them to
+    # all interfaces. No user: override — the image
+    # entrypoint starts as root, fixes /data ownership
+    # and drops privileges to its own seaweed user
+    # before exec'ing the server.
+    # No AWS keys are packaged, so the S3 endpoint
+    # runs without authentication over plain HTTP:
+    # anyone who can reach the port can read, write
+    # and delete stored objects — trusted LAN only,
+    # never expose it to the internet (see the .lang,
+    # disclosed in all 26 languages).
+    command: ["mini", "-dir=/data", "-admin.allowInsecureBind=false", "-webdav.allowInsecureBind=false"]
+    healthcheck:
+      # No built-in HEALTHCHECK in the image config.
+      # The probe uses the image's own wget against
+      # the S3 endpoint root, which answers 200 with
+      # the bucket list while the server is up. Proxy
+      # variables are cleared so the localhost probe
+      # is direct.
+      test: ["CMD-SHELL", "env -u http_proxy -u https_proxy -u HTTP_PROXY -u HTTPS_PROXY wget -q -O /dev/null http://127.0.0.1:8333/ || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18152
+    protocol: http
