@@ -8,13 +8,19 @@ services:
     image: chrislusf/seaweedfs:4.57
     container_name: __APP_ID__
     restart: unless-stopped
+    # V1 fix 2026-12-14: the image entrypoint fixes
+    # /data ownership and drops to its own seaweed
+    # user, but only when run as root; made explicit
+    # here. The TOS installer chowns the data folder
+    # to this user.
+    user: "seaweed"
+    # The image's declared /data volume: the TOS data
+    # folder holds all stored objects and metadata.
+    # An empty folder is safe: the single-node "mini"
+    # mode initializes its storage there on first
+    # start. Back this folder up with the rest of the
+    # NAS data and keep it private.
     volumes:
-      # The image's declared /data volume: the TOS data
-      # folder holds all stored objects and metadata.
-      # An empty folder is safe: the single-node "mini"
-      # mode initializes its storage there on first
-      # start. Back this folder up with the rest of the
-      # NAS data and keep it private.
       - /Volume1/DockerAppData/__APP_ID__/data:/data
     # S3-compatible endpoint only (8333 inside the
     # container). The master, volume, filer, WebDAV
@@ -32,17 +38,23 @@ services:
     # upstream-documented way to keep the
     # unauthenticated Admin UI and WebDAV on loopback
     # inside the container instead of binding them to
-    # all interfaces. No user: override — the image
-    # entrypoint starts as root, fixes /data ownership
-    # and drops privileges to its own seaweed user
-    # before exec'ing the server.
+    # all interfaces. The image entrypoint starts as
+    # root, fixes /data ownership and drops privileges
+    # to its own seaweed user before exec'ing the
+    # server; as that user the root-only steps are
+    # skipped (see the V1 note). Telemetry is off in
+    # this package (-master.telemetry=false): the
+    # embedded master would otherwise send anonymous
+    # cluster statistics to telemetry.seaweedfs.com
+    # once a day by default (upstream default since
+    # 4.41; verified 2026-12-15 in master.go).
     # No AWS keys are packaged, so the S3 endpoint
     # runs without authentication over plain HTTP:
     # anyone who can reach the port can read, write
     # and delete stored objects — trusted LAN only,
     # never expose it to the internet (see the .lang,
     # disclosed in all 26 languages).
-    command: ["mini", "-dir=/data", "-admin.allowInsecureBind=false", "-webdav.allowInsecureBind=false"]
+    command: ["mini", "-dir=/data", "-admin.allowInsecureBind=false", "-webdav.allowInsecureBind=false", "-master.telemetry=false"]
     healthcheck:
       # No built-in HEALTHCHECK in the image config.
       # The probe uses the image's own wget against
